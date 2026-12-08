@@ -3,6 +3,7 @@ This repository is an **unofficial PyTorch implementation** of the paper "**STaR
 
 ## Update!
 **25.06.11:** Our repository was created!
+**26.12.08:** Since this is a team project, add contributors.
 
 ## Overview
 
